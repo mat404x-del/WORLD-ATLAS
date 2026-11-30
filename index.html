@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="World Atlas — دانشنامه تعاملی کشورهای جهان">
+  <title>World Atlas | اطلس جهان</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>WORLD<span class="brand-light">ATLAS</span><small data-i18n="tagline">دانشنامه تعاملی جهان</small></span></a>
+    <nav class="nav-links"><a class="active" href="#home" data-i18n="navHome">خانه</a><a href="#explore" data-i18n="navExplore">کشورها</a><a href="#world-map" data-i18n="navMap">نقشه جهان</a></nav>
+    <div class="top-actions"><button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☼</button><button class="lang-btn" id="langToggle">EN</button><button class="menu-btn" id="menuToggle">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span><span data-i18n="eyebrow">جهان را از زاویه‌ای تازه کشف کن</span></div>
+        <h1 data-i18n-html="heroTitle">یک جهان،<br><em>بی‌نهایت</em> داستان.</h1>
+        <p data-i18n="heroText">از پایتخت‌ها و پرچم‌ها تا فرهنگ، جغرافیا و آمار؛ هرآنچه باید درباره کشورهای جهان بدانید، در یک نگاه.</p>
+        <div class="hero-search"><span>⌕</span><input id="heroSearch" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="نام کشور را جستجو کن..."><kbd>↵</kbd></div>
+        <div class="hero-meta"><span><b id="heroCountryCount">—</b><small data-i18n="countriesCount">کشور و قلمرو</small></span><i></i><span><b>۷</b><small data-i18n="continents">قاره</small></span><i></i><span><b>۲</b><small data-i18n="languages">زبان</small></span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="globe-wrap"><div class="globe"><div class="globe-grid"></div><div class="globe-shine"></div><span class="globe-pin pin-one"></span><span class="globe-pin pin-two"></span><span class="globe-pin pin-three"></span></div></div>
+        <div class="float-card card-pop"><span class="mini-icon">👥</span><div><small data-i18n="worldPopulation">جمعیت جهان</small><strong>8B+</strong></div></div>
+        <div class="float-card card-area"><span class="mini-icon">🌐</span><div><small data-i18n="discover">برای کشف آماده‌ای؟</small><strong data-i18n="exploreNow">شروع کاوش</strong></div></div>
+        <div class="hero-coordinate">35°41' N&nbsp; 51°25' E</div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap reveal">
+      <article class="stat-card"><span class="stat-icon">🌍</span><div><small data-i18n="statCountries">کشورهای فهرست‌شده</small><strong id="statCountries">—</strong><em data-i18n="liveData">داده زنده</em></div></article>
+      <article class="stat-card"><span class="stat-icon">🏙️</span><div><small data-i18n="statCapitals">پایتخت‌های ثبت‌شده</small><strong id="statCapitals">—</strong><em data-i18n="worldwide">در سراسر جهان</em></div></article>
+      <article class="stat-card"><span class="stat-icon">🗣️</span><div><small data-i18n="statLanguages">تنوع زبانی</small><strong id="statLanguages">—</strong><em data-i18n="languagesTracked">زبان ثبت‌شده</em></div></article>
+      <article class="stat-card"><span class="stat-icon">🧭</span><div><small data-i18n="statRegions">مناطق جغرافیایی</small><strong>7</strong><em data-i18n="continentsExplore">قاره برای کاوش</em></div></article>
+    </section>
+
+    <section class="section-wrap explore-section" id="explore">
+      <div class="section-heading reveal"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="directory">دایرةالمعارف کشورها</span></div><h2 data-i18n="exploreTitle">کجا را می‌خواهی <em>کشف کنی؟</em></h2><p data-i18n="exploreSub">کشور موردنظرت را پیدا کن و با جزئیات بیشتری آشنا شو.</p></div><a class="text-link" href="#countryGrid" data-i18n="viewAll">مشاهده همه کشورها ↗</a></div>
+      <div class="filter-row reveal">
+        <div class="search-box"><span>⌕</span><input id="countrySearch" type="search" data-i18n-placeholder="filterSearch" placeholder="جستجوی نام کشور، پایتخت..."><button id="clearSearch" aria-label="Clear">×</button></div>
+        <select id="regionFilter" aria-label="Filter by region"><option value="all" data-i18n="allContinents">همه قاره‌ها</option></select>
+        <select id="sortFilter" aria-label="Sort"><option value="name" data-i18n="sortName">مرتب‌سازی: نام</option><option value="population" data-i18n="sortPopulation">جمعیت: بیشترین</option><option value="area" data-i18n="sortArea">مساحت: بیشترین</option></select>
+      </div>
+      <div class="results-line"><span id="resultsLabel" data-i18n="loading">در حال دریافت اطلاعات کشورها...</span><span class="source-note" id="liveStatus" aria-live="polite" data-i18n="sourceNote">داده‌های آفلاین؛ در صورت اتصال به اینترنت به‌روزرسانی می‌شوند</span><button class="live-refresh-btn" id="refreshLive" type="button">↻ به‌روزرسانی اطلاعات</button></div>
+      <div class="country-grid" id="countryGrid"><div class="loading-state"><div class="loader"></div><span data-i18n="loadingCountries">در حال بارگذاری اطلس جهان...</span></div></div>
+      <div class="load-more-wrap"><button id="loadMore" class="outline-btn" hidden data-i18n="loadMore">نمایش کشورهای بیشتر</button></div>
+    </section>
+
+    <section class="map-section" id="world-map"><div class="section-wrap map-inner">
+      <div class="section-heading reveal"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="mapEyebrow">جهان در یک نگاه</span></div><h2 data-i18n="mapTitle">روی نقشه <em>قدم بزن.</em></h2><p data-i18n="mapSub">نقشه را جابه‌جا و بزرگ‌نمایی کن و گوشه‌وکنار جهان را ببین.</p></div><div class="map-badge"><span class="pulse-dot"></span><span data-i18n="interactiveMap">نقشه تعاملی</span></div></div>
+      <div class="map-frame reveal"><div class="continent-grid" id="continentGrid"></div><div class="map-caption"><span>✦</span><span data-i18n="mapCaption">هر قاره، دنیایی برای کشف دارد.</span></div></div>
+    </div></section>
+
+    <section class="section-wrap fact-strip reveal"><div class="fact-symbol">✳</div><div><small data-i18n="didYouKnow">آیا می‌دانستی؟</small><h3 data-i18n="factTitle">هر کشور، دنیایی از شگفتی‌هاست.</h3><p data-i18n="factText">از جزیره‌های کوچک اقیانوس آرام تا سرزمین‌های پهناور آسیا؛ جهان پر از تفاوت‌های دیدنی است.</p></div><a href="#explore" class="round-arrow">↗</a></section>
+  </main>
+
+  <footer class="footer"><div class="section-wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">W</span><span>WORLD<span class="brand-light">ATLAS</span><small data-i18n="tagline">دانشنامه تعاملی جهان</small></span></a><p data-i18n="footerText">برای کنجکاوان جهان ساخته شده است.</p><span>© 2026 WORLD ATLAS</span></div></footer>
+  <div class="toast" id="toast"></div>
+  <script src="js/countries-data.js"></script><script src="js/countries.js"></script><script src="js/live-data.js"></script><script src="js/app.js"></script>
+</body>
+</html>
